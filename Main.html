@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Diagnóstico de Acessibilidade Web - Cine Arte Pajuçara</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="theme.css">
+
+<script src="theme-switcher.js" defer></script>
+
+</head>
+
+<body class="slide-mode theme-default">
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 1 - CAPA
+
+--------------------------------------- -->
+
+<section class="slide s1 active" aria-label="Slide 1 de 20 - Capa">
+
+  <div class="bg-circle c1"></div>
+
+  <div class="bg-circle c2"></div>
+
+  <!-- decorative banana hint -->
+
+  <svg class="deco-banana" style="right:-40px;bottom:-20px;width:340px;" viewBox="0 0 340 220" fill="none">
+
+    <ellipse cx="200" cy="110" rx="160" ry="40" fill="#F5D14A" transform="rotate(-30 200 110)" opacity="0.6"/>
+
+    <ellipse cx="200" cy="110" rx="120" ry="24" fill="#fff" transform="rotate(-30 200 110)" opacity="0.3"/>
+
+  </svg>
+
+  <div class="inner">
+
+    <span class="tag">Seminário INHC</span>
+
+    <h1>Diagnóstico de <em>Acessibilidade Web</em></h1>
+
+    <p class="subtitle">Avaliação da página Cine Arte Pajuçara.</p>
+
+    <div class="meta">Bacharelato em Sistemas de Informação · IFAL · Maceió, 2026</div>
+
+  </div>
+
+  <span class="slide-number">01 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 2 - EQUIPA
+
+--------------------------------------- -->
+
+<section class="slide s2" aria-label="Slide 2 de 20 - Equipe técnica">
+
+  <div class="left-bar">
+
+    <span class="label">Projeto</span>
+
+    <h2>A Equipe Técnica</h2>
+
+    <p>Analistas de acessibilidade do Bacharelado em Sistemas de Informação - IFAL.</p>
+
+  </div>
+
+  <div class="right">
+
+    <h3>Avaliadores</h3>
+
+    <div class="member">
+
+      <div class="avatar">BG</div>
+
+      <div><div class="member-name">Bruno Gabriel dos Santos Lima</div></div>
+
+    </div>
+
+    <div class="member">
+
+      <div class="avatar">CH</div>
+
+      <div><div class="member-name">Carlos Henrique Roque Ferreira</div></div>
+
+    </div>
+
+    <div class="member">
+
+      <div class="avatar">EP</div>
+
+      <div><div class="member-name">Eduardo Pereira Calado</div></div>
+
+    </div>
+
+    <div class="obj-box">
+
+      <strong>Objeto de Estudo</strong>
+
+      <p>Website oficial do Cine Arte Pajuçara - o cinema mais tradicional e cultural de Maceió, AL.</p>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">02 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 3 - INTRODU--O
+
+--------------------------------------- -->
+
+<section class="slide s3" aria-label="Slide 3 de 20 - Introdução">
+
+  <div class="stripe"></div>
+
+  <div class="inner">
+
+    <span class="eyebrow">Contexto &amp; Justificação</span>
+
+    <h2>A Web foi feita para <em>todos</em></h2>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <div class="icon">💡</div>
+
+        <h4>Web Democrática</h4>
+
+        <p>Eliminação de barreiras digitais para Pessoas com Deficiência (PcD) como direito fundamental.</p>
+
+      </div>
+
+      <div class="card accent">
+
+        <div class="icon">✨</div>
+
+        <h4>Inclusão Social</h4>
+
+        <p>Acessibilidade não é um "extra" - é cidadania digital garantida por lei e por ética profissional.</p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="icon">⚠️</div>
+
+        <h4>O Problema</h4>
+
+        <p>Plataformas culturais frequentemente negligenciam utilizadores que dependem de tecnologias assistivas.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.4)">03 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 4 - OBJETIVOS
+
+--------------------------------------- -->
+
+<section class="slide s4" aria-label="Slide 4 de 20 - Objetivos">
+
+  <div class="header">
+
+    <span class="eyebrow">O que queremos alcançar</span>
+
+    <h2>Objetivos do Diagnóstico</h2>
+
+  </div>
+
+  <div style="padding: 14px 56px 0;">
+
+    <div class="general-obj">
+
+      <strong>Objetivo Geral</strong>
+
+      Identificar barreiras de navegação confrontando o código-fonte com as diretrizes internacionais de acessibilidade (WCAG 2.1).
+
+    </div>
+
+  </div>
+
+  <div class="body">
+
+    <div class="obj-item">
+
+      <div class="obj-num">1</div>
+
+      <div class="obj-text"><h4>Varredura Automatizada</h4><p>Executar análise via AccessMonitor para métricas quantitativas iniciais.</p></div>
+
+    </div>
+
+    <div class="obj-item">
+
+      <div class="obj-num">2</div>
+
+      <div class="obj-text"><h4>Inspeção Manual</h4><p>Validação humana via checklist "Acesso para Todos".</p></div>
+
+    </div>
+
+    <div class="obj-item">
+
+      <div class="obj-num">3</div>
+
+      <div class="obj-text"><h4>Mapear Impactos</h4><p>Compreender como a falha de código afeta o utilizador real.</p></div>
+
+    </div>
+
+    <div class="obj-item">
+
+      <div class="obj-num">4</div>
+
+      <div class="obj-text"><h4>Propor Correções</h4><p>Soluções técnicas ao nível de engenharia de front-end.</p></div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">04 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 5 - METODOLOGIA
+
+--------------------------------------- -->
+
+<section class="slide s5" aria-label="Slide 5 de 20 - Metodologia">
+
+  <div class="top">
+
+    <span class="eyebrow">Como avaliámos</span>
+
+    <h2>Abordagem Híbrida de Auditoria</h2>
+
+  </div>
+
+  <div class="body">
+
+    <div class="meth-card auto">
+
+      <span class="badge">Automatizado</span>
+
+      <h4>AccessMonitor</h4>
+
+      <p>Recolha de métricas quantitativas e mapeamento inicial. Análise de 919 elementos HTML em tempo real.</p>
+
+    </div>
+
+    <div class="meth-card manual">
+
+      <span class="badge">Manual</span>
+
+      <h4>Inspeção Heurística</h4>
+
+      <p>Checklist "Acesso para Todos" - validação contextual humana que vai além do que as máquinas detectam.</p>
+
+    </div>
+
+  </div>
+
+  <div class="insight">
+
+    <span class="bulb">-</span>
+
+    <p>Devido às <strong>limitações da varredura automática</strong>, a metodologia híbrida é exigida para filtrar falsos positivos e mapear barreiras que os softwares não avaliam de forma autônoma.</p>  </div>
+
+  <span class="slide-number">05 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 6 - DIRETRIZES
+
+--------------------------------------- -->
+
+<section class="slide s6" aria-label="Slide 6 de 20 - Diretrizes">
+
+  <div class="inner">
+
+    <div class="left">
+
+      <span class="eyebrow">Base normativa</span>
+
+      <h2>Referenciais Teóricos e <em>Diretrizes</em></h2>
+
+      <p>Baseada na WCAG 2.1 (Web Content Accessibility Guidelines), padrão internacional de acessibilidade web.</p>
+
+      <div class="levels" style="margin-top:24px;">
+
+        <div class="level a"><span class="lv">A</span><p>Obrigatório</p></div>
+
+        <div class="level aa"><span class="lv">AA</span><p>Recomendado</p></div>
+
+        <div class="level aaa"><span class="lv">AAA</span><p>Avançado</p></div>
+
+      </div>
+
+    </div>
+
+    <div class="right">
+
+      <div class="princ p">
+
+        <div class="letter">P</div>
+
+        <div class="princ-text"><h4>Perceptível</h4><p>O conteúdo deve ser apresentado de formas que os utilizadores possam perceber.</p></div>
+
+      </div>
+
+      <div class="princ o">
+
+        <div class="letter">O</div>
+
+        <div class="princ-text"><h4>Operável</h4><p>A interface e a navegação devem ser operáveis por qualquer utilizador.</p></div>
+
+      </div>
+
+      <div class="princ c">
+
+        <div class="letter">C</div>
+
+        <div class="princ-text"><h4>Compreensível</h4><p>As informações e o funcionamento da interface devem ser compreensíveis.</p></div>
+
+      </div>
+
+      <div class="princ r">
+
+        <div class="letter">R</div>
+
+        <div class="princ-text"><h4>Robusto</h4><p>O conteúdo deve ser interpretável por tecnologias assistivas atuais e futuras.</p></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.3)">06 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 7 - RAIO-X AUTOMATIZADO
+
+--------------------------------------- -->
+
+<section class="slide s7" aria-label="Slide 7 de 20 - Resultados AccessMonitor">
+
+  <div class="top">
+
+    <span class="eyebrow">Resultados AccessMonitor</span>
+
+    <h2>Raio-X Automatizado da Página</h2>
+
+  </div>
+
+  <div class="body">
+
+    <div class="score-box">
+
+      <span class="score-label">Pontuação Global</span>
+
+      <span class="score-value">7.9</span>
+
+      <span class="score-sub">de 10 pontos</span>
+
+    </div>
+
+    <div class="metrics">
+
+      <div class="metric total">
+
+        <div class="m-val">919</div>
+
+        <div class="m-label">Elementos (x)HTML analisados</div>
+
+      </div>
+
+      <div class="metric success">
+
+        <div class="m-val">24</div>
+
+        <div class="m-label">Práticas de sucesso validadas</div>
+
+      </div>
+
+      <div class="metric error">
+
+        <div class="m-val">7</div>
+
+        <div class="m-label">Erros críticos (Nível A)</div>
+
+      </div>
+
+      <div class="metric warning">
+
+        <div class="m-val">7</div>
+
+        <div class="m-label">Alertas e avisos detetados</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="alert">-️ <strong>Nota:</strong> Uma pontuação de 7.9 é enganosa. Basta um único erro crítico num botão principal para que um utilizador cego não consiga comprar um bilhete.
+
+  </div>
+
+  <span class="slide-number">07 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 8 - VIS-O GERAL DOS ERROS
+
+--------------------------------------- -->
+
+<section class="slide s8" aria-label="Slide 8 de 20 - Visão geral dos erros críticos">
+
+  <div class="inner">
+
+    <span class="eyebrow">Barreiras identificadas</span>
+
+    <h2>Erros Críticos de Nível A</h2>
+
+    <div class="errors">
+
+      <div class="err-item">
+
+        <div class="err-num">1</div>
+
+        <div class="err-text">
+
+          <h4>Quebra do Fluxo de Foco</h4>
+
+          <p>Navegação por teclado comprometida por uso incorreto de tabindex.</p>
+
+          <span class="wcag-tag">WCAG 2.4.1</span>
+
+        </div>
+
+      </div>
+
+      <div class="err-item">
+
+        <div class="err-num">2</div>
+
+        <div class="err-text">
+
+          <h4>Hiperligações Vazias</h4>
+
+          <p>Links sem texto visível ou aria-label - leitores de ecrã anunciam apenas "link".</p>
+
+          <span class="wcag-tag">WCAG 4.1.2</span>
+
+        </div>
+
+      </div>
+
+      <div class="err-item">
+
+        <div class="err-num">3</div>
+
+        <div class="err-text">
+
+          <h4>Ausência de Título &lt;h1&gt;</h4>
+
+          <p>Hierarquia semântica corrompida - a âncora da página está ausente.</p>
+
+          <span class="wcag-tag">WCAG 1.3.1</span>
+
+        </div>
+
+      </div>
+
+      <div class="err-item">
+
+        <div class="err-num">4</div>
+
+        <div class="err-text">
+
+          <h4>Atributos "alt" Incorretos</h4>
+
+          <p>Horários e preços como imagem com alt gerado automaticamente (nome do ficheiro).</p>
+
+          <span class="wcag-tag">WCAG 1.2.1</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.3)">08 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 9 - BARREIRA 1: FOCO
+
+--------------------------------------- -->
+
+<section class="slide tech-slide" aria-label="Slide 9 de 20 - Barreira: Fluxo de foco">
+
+  <div class="top-bar"></div>
+
+  <div class="inner">
+
+    <div class="left-col">
+
+      <span class="eyebrow">Análise Técnica - Barreira 1</span>
+
+      <h2>Fluxo de Foco por Teclado</h2>
+
+      <span class="wcag">WCAG 2.4.1</span>
+
+      <p>O uso incorreto do atributo <code>tabindex</code> quebra a sequência lógica de navegação por teclado (tecla Tab), tornando o site inoperável para utilizadores com deficiência motora.</p>
+
+    </div>
+
+    <div class="right-col">
+
+      <div class="code-row">
+
+        <div class="code-block">
+
+          <span class="comment">/* Código problemático */</span><br>
+
+          &lt;<span class="kw">div</span> <span class="attr">tabindex</span>=<span class="val">"99"</span>&gt;Rodapé&lt;/<span class="kw">div</span>&gt;<br>
+
+          &lt;<span class="kw">section</span> <span class="attr">tabindex</span>=<span class="val">"-1"</span>&gt;Filmes em Cartaz&lt;/<span class="kw">section</span>&gt;
+
+        </div>
+
+        <img src="Figura1.png" alt="Captura do fluxo de foco no site Cine Arte Pajuçara" class="thumb-img">
+
+      </div>
+
+      <div class="problem-box">
+
+        <div class="label">O Problema</div>
+
+        <p>Ao pressionar Tab, o foco salta o conteúdo central (cartazes, filmes) e é enviado diretamente para o rodapé, tornando a seleção de filmes impossível.</p>
+
+      </div>
+
+      <div class="impact-box">
+
+        <div class="label">Impacto Real</div>
+
+        <p>Para utilizadores que não usam rato, o site torna-se completamente inoperável na secção mais importante: a escolha do filme.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">09 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 10 - BARREIRA 2: LINKS VAZIOS
+
+--------------------------------------- -->
+
+<section class="slide tech-slide" aria-label="Slide 10 de 20 - Barreira: Hiperligações vazias">
+
+  <div class="top-bar"></div>
+
+  <div class="inner">
+
+    <div class="left-col">
+
+      <span class="eyebrow">Análise Técnica - Barreira 2</span>
+
+      <h2>Hiperligações Vazias</h2>
+
+      <span class="wcag">WCAG 4.1.2</span>
+
+      <p>Links para redes sociais e "voltar ao topo" não possuem texto visível nem <code>aria-label</code> - leitores de ecrã anunciam apenas "link" sem contexto.</p>
+
+    </div>
+
+    <div class="right-col">
+
+      <div class="code-row">
+
+        <div class="code-block">
+
+          <span class="comment">/* Link sem nome acessível */</span><br>
+
+          &lt;<span class="kw">a</span> <span class="attr">href</span>=<span class="val">"https://instagram.com/..."</span><br>
+
+          &nbsp;&nbsp; <span class="attr">class</span>=<span class="val">"icon-link"</span>&gt;<br>
+
+          &lt;/<span class="kw">a</span>&gt;<br><br>
+
+          <span class="comment">/* Solução correta */</span><br>
+
+          &lt;<span class="kw">a</span> <span class="attr">href</span>=<span class="val">"..."</span> <span class="attr">aria-label</span>=<span class="val">"Instagram"</span>&gt;&lt;/<span class="kw">a</span>&gt;
+
+        </div>
+
+        <img src="Figura2.png" alt="Exemplo de hiperligação sem texto visível" class="thumb-img">
+
+      </div>
+
+      <div class="problem-box">
+
+        <div class="label">O Problema</div>
+
+        <p>O desenvolvedor usou um ícone CSS, esquecendo o nome acessível. Leitores de ecrã não leem pixels - leem código.</p>
+
+      </div>
+
+      <div class="impact-box">
+
+        <div class="label">Impacto Real</div>
+
+        <p>NVDA e JAWS anunciam "link" repetidamente sem indicar o destino. O utilizador clica às cegas, sem saber para onde vai.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">10 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 11 - BARREIRA 3: ARQUITETURA H1
+
+--------------------------------------- -->
+
+<section class="slide tech-slide" aria-label="Slide 11 de 20 - Barreira: Arquitetura de informação">
+
+  <div class="top-bar"></div>
+
+  <div class="inner">
+
+    <div class="left-col">
+
+      <span class="eyebrow">Análise Técnica - Barreira 3</span>
+
+      <h2>Arquitetura de Informação Semântica</h2>
+
+      <span class="wcag">WCAG 1.3.1 / 2.4.10</span>
+
+      <p>A página utiliza h2, h3, h4, mas não possui a tag h1. A hierarquia semântica está corrompida desde o início.</p>
+
+    </div>
+
+    <div class="right-col">
+
+      <div class="code-block">
+
+        <span class="comment">/* Estrutura atual - INCORRETA */</span><br>
+
+        <span class="val">&lt;!-- - h1 ausente! --&gt;</span><br>
+
+        &lt;<span class="kw">h2</span>&gt;Filmes em Cartaz&lt;/<span class="kw">h2</span>&gt;<br>
+
+        &lt;<span class="kw">h3</span>&gt;Evento Especial&lt;/<span class="kw">h3</span>&gt;<br><br>
+
+        <span class="comment">/* Estrutura correta */</span><br>
+
+        &lt;<span class="kw">h1</span>&gt;Cine Arte Pajuçara&lt;/<span class="kw">h1</span>&gt;<br>
+
+        &lt;<span class="kw">h2</span>&gt;Filmes em Cartaz&lt;/<span class="kw">h2</span>&gt;
+
+      </div>
+
+      <div class="problem-box">
+
+        <div class="label">O Problema</div>
+
+        <p>Para utilizadores com visão, o tamanho de fonte indica o título. Para um leitor de ecrã, o H1 é a âncora da página - sua ausência desorienta o utilizador.</p>
+
+      </div>
+
+      <div class="impact-box">
+
+        <div class="label">Impacto Real</div>
+
+        <p>- como entregar um livro sem título na capa. A árvore semântica do HTML está corrompida logo no início da navegação.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">11 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 12 - BARREIRA 4: ALT TEXT
+
+--------------------------------------- -->
+
+<section class="slide tech-slide" aria-label="Slide 12 de 20 - Barreira: Atributo alt incorreto">
+
+  <div class="top-bar"></div>
+
+  <div class="inner">
+
+    <div class="left-col">
+
+      <span class="eyebrow">Análise Técnica - Barreira 4</span>
+
+      <h2>Atributo "alt" Incorreto em Imagens Vitais</h2>
+
+      <span class="wcag">WCAG 1.1.1</span>
+
+      <p>Tabelas de preços e horários estão em formato de imagem. O alt foi gerado automaticamente com o nome do ficheiro.</p>
+
+    </div>
+
+    <div class="right-col">
+
+      <div class="code-row">
+
+        <div class="code-block">
+
+          <span class="comment">/* Código atual - IN-TIL para acessibilidade */</span><br>
+
+          &lt;<span class="kw">img</span> <span class="attr">src</span>=<span class="val">"precos.jpg"</span><br>
+
+          &nbsp;&nbsp;&nbsp;&nbsp; <span class="attr">alt</span>=<span class="val">"Card_ESTACIONAMENTO_Banner.jpg"</span>&gt;<br><br>
+
+          <span class="comment">/* Alt correto */</span><br>
+
+          &lt;<span class="kw">img</span> <span class="attr">src</span>=<span class="val">"precos.jpg"</span><br>
+
+          &nbsp;&nbsp;&nbsp;&nbsp; <span class="attr">alt</span>=<span class="val">"Tabela de preços: Inteira R$30, Meia R$15"</span>&gt;
+
+        </div>
+
+        <img src="Figura9.png" alt="Exemplo de alt incorreto gerado automaticamente" class="thumb-img">
+
+      </div>
+
+      <div class="problem-box">
+
+        <div class="label">O Problema</div>
+
+        <p>O CMS gerou o alt automaticamente com o nome do ficheiro. Horários e preços de filmes estão completamente inacessíveis.</p>
+
+      </div>
+
+      <div class="impact-box">
+
+        <div class="label">Impacto Real - O Mais Grave</div>
+
+        <p>A informação vital do cinema - preços e horários - está totalmente inacessível para utilizadores que não veem o ecrã.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">12 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 13 - BARREIRA 5: META REFRESH
+
+--------------------------------------- -->
+
+<section class="slide tech-slide" aria-label="Slide 13 de 20 - Barreira: Meta refresh">
+
+  <div class="top-bar"></div>
+
+  <div class="inner">
+
+    <div class="left-col">
+
+      <span class="eyebrow">Análise Técnica - Barreira 5</span>
+
+      <h2>Interrupções de Contexto (Meta Refresh)</h2>
+
+      <span class="wcag">WCAG 2.2.4</span>
+
+      <p>A página sofre atualização automática e forçada a cada 5 minutos, desorienta completamente utilizadores de leitores de ecrã.</p>
+
+    </div>
+
+    <div class="right-col">
+
+      <div class="code-block">
+
+        <span class="comment">/* Código problemático */</span><br>
+
+        &lt;<span class="kw">meta</span><br>
+
+        &nbsp; <span class="attr">http-equiv</span>=<span class="val">"refresh"</span><br>
+
+        &nbsp; <span class="attr">content</span>=<span class="val">"300"</span>&gt;&nbsp;<span class="comment">/* 5 minutos */</span><br><br>
+
+        <span class="comment">/* Solução: remover ou usar JS condicional */</span>
+
+      </div>
+
+      <div class="problem-box">
+
+        <div class="label">O Problema</div>
+
+        <p>Para manter o site "atualizado", ele dá um refresh forçado a cada 5 minutos, reiniciando todos os leitores de ecrã do zero.</p>
+
+      </div>
+
+      <div class="impact-box">
+
+        <div class="label">Impacto Real</div>
+
+        <p>Imagine ouvir um parágrafo a meio via voz sintética e o site reiniciar abruptamente, voltando ao topo. - uma experiência profundamente desorientante.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">13 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 14 - USABILIDADE / ALERTAS
+
+--------------------------------------- -->
+
+<section class="slide s14" aria-label="Slide 14 de 20 - Usabilidade e alertas">
+
+  <div class="header">
+
+    <span class="eyebrow">Alertas de Usabilidade</span>
+
+    <h2>Além dos Erros Críticos</h2>
+
+  </div>
+
+  <div class="body">
+
+    <div class="warn-card">
+
+      <div class="warn-icon">📝</div>
+
+      <h4>Texto Justificado (CSS)</h4>
+
+      <p>O CSS usa <code>text-align: justify</code>, criando "rios de espaço em branco" entre palavras - um anti-padrão de design inclusivo que prejudica especialmente utilizadores com dislexia.</p>
+
+      <span class="wcag">WCAG 1.4.8</span>
+
+    </div>
+
+    <div class="warn-card">
+
+      <div class="warn-icon">🎠</div>
+
+      <h4>Miniaturas Vazias no Carrossel</h4>
+
+      <p>As setas de navegação do carrossel possuem <code>alt=""</code>, ocultando completamente a função interativa dos botões de deslize para tecnologias assistivas.</p>
+
+      <span class="wcag">WCAG 1.1.1</span>
+
+    </div>
+
+    <div class="tip">
+
+      <span style="font-size:18px; flex-shrink:0;">💡</span>
+
+      <p>Alertas não são erros bloqueadores, mas acumulam fricção. Para utilizadores com dislexia ou baixa literacia, cada alerta representa uma barreira adicional à experiência cultural.</p>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">14 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 15 - TESTE ZOOM 200%
+
+--------------------------------------- -->
+
+<section class="slide s15" aria-label="Slide 15 de 20 - Teste de zoom 200%">
+
+  <div class="inner">
+
+    <div class="left">
+
+      <span class="eyebrow">Prova de Inspeção Manual</span>
+
+      <h2>Teste do Zoom a 200%</h2>
+
+      <span class="badge">WCAG 1.4.4</span>
+
+      <p>Simulámos um utilizador com baixa visão. Ao dar zoom de 200% no browser, o layout CSS colapsou parcialmente - um claro sinal de ausência de design fluido.</p>
+
+    </div>
+
+    <div class="right">
+
+      <div class="test-row">
+
+        <div class="test-box before">
+
+          <div class="tl">Antes (100%)</div>
+
+          <ul>
+
+            <li>Layout visual correto</li>
+
+            <li>Sem rolagem horizontal</li>
+
+            <li>Textos dentro dos limites</li>
+
+            <li>Navegação funcional</li>
+
+          </ul>
+
+        </div>
+
+        <div class="test-box after">
+
+          <div class="tl">Depois (200%)</div>
+
+          <ul>
+
+            <li>Aparecimento de scroll horizontal</li>
+
+            <li>Corte (clipping) de textos importantes</li>
+
+            <li>Layout parcialmente colapsado</li>
+
+            <li>Conteúdo fora dos limites visíveis</li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="wcag-ref">
+
+        <strong>Conclusão:</strong> O CSS não é suficientemente fluido (responsivo). O layout depende de larguras fixas em px, quebrando quando o utilizador necessita de ampliar para leitura.
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.3)">15 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 16 - FALSO POSITIVO
+
+--------------------------------------- -->
+
+<section class="slide s16" aria-label="Slide 16 de 20 - Identificação de falso positivo">
+
+  <div class="top">
+
+    <span class="eyebrow">Refinamento Técnico</span>
+
+    <h2>Identificação de Falso Positivo</h2>
+
+  </div>
+
+  <div class="body">
+
+    <div class="fp-card machine">
+
+      <div class="fc-header">
+
+        <div class="fc-icon">🤖</div>
+
+        <span class="fc-title">O que o software disse</span>
+
+      </div>
+
+      <p>O AccessMonitor acusou "Baixo Contraste" no botão de "Saltar para o Conteúdo".</p>
+
+      <div class="code-snippet">button.skip-link { color: #fff; background: transparent; visibility: hidden; }</div>
+
+    </div>
+
+    <div class="fp-card human">
+
+      <div class="fc-header">
+
+        <div class="fc-icon">🧑‍💻</div>
+
+        <span class="fc-title">O que a equipe descobriu</span>
+
+      </div>
+
+      <p>O botão é projetado em CSS para ficar <em>oculto fora do ecrã</em> e só fica visível (com contraste adequado) quando recebe o foco do teclado via <code>:focus</code>.</p>
+
+      <div class="verdict">
+
+        <span class="v-badge">Falso Positivo</span>
+
+        <p>Ao testar a pseudo-classe <code>:focus</code>, o contraste estava perfeito quando ativo. A máquina analisou um estado visual incorreto.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">16 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 17 - CSS DISABLED
+
+--------------------------------------- -->
+
+<section class="slide s17" aria-label="Slide 17 de 20 - Teste CSS desativado">
+
+  <div class="inner">
+
+    <div class="left">
+
+      <span class="eyebrow">Teste de Robustez</span>
+
+      <h2>HTML Sem <em>CSS</em></h2>
+
+      <p class="desc">Desativámos a folha de estilos pelo painel de programador para verificar se a estrutura HTML pura faz sentido lógico sem formatação.</p>
+
+    </div>
+
+    <div class="right">
+
+      <div class="test-item fail">
+
+        <div class="ti-icon">❌</div>
+
+        <div class="ti-text"><h4>Textos em branco desaparecidos</h4><p>Texto branco no fundo padrão do browser tornou-se invisível.</p></div>
+
+      </div>
+
+      <div class="test-item fail">
+
+        <div class="ti-icon">❌</div>
+
+        <div class="ti-text"><h4>SVGs sem dimensão explícita</h4><p>Ícones vetoriais ocuparam o ecrã inteiro por falta de width/height no HTML.</p></div>
+
+      </div>
+
+      <div class="test-item fail">
+
+        <div class="ti-icon">❌</div>
+
+        <div class="ti-text"><h4>Mapas sem contexto semântico</h4><p>Sem CSS, os mapas incorporados perderam todo o sentido visual e estrutural.</p></div>
+
+      </div>
+
+      <div class="conclusion">
+
+        <p><strong>Dependência excessiva do CSS:</strong> Um HTML semântico deve contar uma história lógica mesmo sem cores ou formatação. A marcação atual falhou neste teste de stress estrutural.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.3)">17 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 18 - VEREDITO
+
+--------------------------------------- -->
+
+<section class="slide s18" aria-label="Slide 18 de 20 - Sumário e veredito">
+
+  <div class="top-band">
+
+    <span class="eyebrow">Sumário Real de Conformidade</span>
+
+    <h2>Veredito Técnico Final</h2>
+
+  </div>
+
+  <div class="body">
+
+    <div class="stat ok">
+
+      <div class="val">28</div>
+
+      <p>Práticas validadas como aceitáveis</p>
+
+    </div>
+
+    <div class="stat err">
+
+      <div class="val">6</div>
+
+      <p>Barreiras reais confirmadas (Nível A)</p>
+
+    </div>
+
+    <div class="stat err">
+
+      <div class="val">7+</div>
+
+      <p>Alertas e avisos de usabilidade</p>
+
+    </div>
+
+    <div class="verdict-box">
+
+      <span class="vb-tag">Não Apto</span>
+
+      <p class="vb-text">O portal atual do Cine Arte Pajuçara <strong style="color:white">não está apto</strong> a fornecer uma experiência autónoma e inclusiva para utilizadores de tecnologias assistivas. As 6 barreiras de Nível A são intransponíveis sem correção de código.</p>
+
+    </div>
+
+  </div>
+
+  <span class="slide-number">18 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 19 - PLANO DE A--O
+
+--------------------------------------- -->
+
+<section class="slide s19" aria-label="Slide 19 de 20 - Plano de ação">
+
+  <div class="inner">
+
+    <span class="eyebrow">Engenharia de Correção</span>
+
+    <h2>Plano de Ação e <em>Melhorias</em></h2>
+
+    <div class="actions">
+
+      <div class="action-card">
+
+        <div class="ac-header"><div class="ac-num">1</div><h4>Corrigir Fluxo de Foco</h4></div>
+
+        <div class="code-fix">tabindex="0" /* sequência natural */</div>
+
+        <p>Remover ou reestruturar todos os tabindex para restaurar a ordem lógica de navegação por teclado.</p>
+
+      </div>
+
+      <div class="action-card">
+
+        <div class="ac-header"><div class="ac-num">2</div><h4>Inserir H1 e Estrutura Semântica</h4></div>
+
+        <div class="code-fix">&lt;h1&gt;Cine Arte Pajuçara&lt;/h1&gt;</div>
+
+        <p>Reestruturar toda a hierarquia de cabeçalhos para restaurar a árvore semântica da página.</p>
+
+      </div>
+
+      <div class="action-card">
+
+        <div class="ac-header"><div class="ac-num">3</div><h4>Adicionar aria-label aos Links</h4></div>
+
+        <div class="code-fix">aria-label="Instagram do cinema"</div>
+
+        <p>Nomear todos os links e botões com ícone para que leitores de ecrã anunciem o destino corretamente.</p>
+
+      </div>
+
+      <div class="action-card">
+
+        <div class="ac-header"><div class="ac-num">4</div><h4>Substituir Imagens por HTML Real</h4></div>
+
+        <div class="code-fix">&lt;table&gt; para preços e horários &lt;/table&gt;</div>
+
+        <p>Converter tabelas de preços e horários de imagem para HTML semântico acessível e indexável.</p>
+
+      </div>
+
+    </div>
+
+    <div class="cta">Correções de front-end simples - não exigem refatorização de back-end. Apenas higiene semântica de HTML e atributos ARIA.</div>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.4)">19 / 20</span>
+
+</section>
+
+
+
+<!-- ---------------------------------------
+
+     SLIDE 20 - ENCERRAMENTO
+
+--------------------------------------- -->
+
+<section class="slide s20" aria-label="Slide 20 de 20 - Encerramento">
+
+  <div class="bg-shape s1"></div>
+
+  <div class="bg-shape s2"></div>
+
+  <!-- Decorative banana shape -->
+
+  <svg class="banana-deco" style="right:20px;top:20px;width:200px;opacity:0.15" viewBox="0 0 200 200" fill="none">
+
+    <ellipse cx="130" cy="70" rx="90" ry="22" fill="#F5D14A" transform="rotate(-40 130 70)"/>
+
+    <ellipse cx="130" cy="70" rx="60" ry="12" fill="#fff" transform="rotate(-40 130 70)" opacity="0.5"/>
+
+  </svg>
+
+  <div class="inner">
+
+    <div class="quote-mark">"</div>
+
+    <blockquote>A acessibilidade web não é uma funcionalidade a ser adicionada no final do projeto - é a base da arquitetura da informação.</blockquote>
+
+    <p class="team-names">Bruno Gabriel · Carlos Henrique · Eduardo Pereira</p>
+
+    <span class="qa-badge">Dúvidas &amp; Discussão</span>
+
+  </div>
+
+  <span class="slide-number" style="color:rgba(255,255,255,0.4)">20 / 20</span>
+
+</section>
+
+
+
+<div class="slide-controls">
+
+  <button class="nav-btn prev" type="button" aria-label="Anterior"><span aria-hidden="true">&#8249;</span><span class="sr-only">Anterior</span></button>
+
+  <button class="nav-btn next" type="button" aria-label="Próximo"><span aria-hidden="true">&#8250;</span><span class="sr-only">Próximo</span></button>
+
+  <button id="theme-toggle-btn" class="nav-btn theme-toggle" type="button" aria-label="Alternar tema"><span aria-hidden="true">&#127769;</span><span class="sr-only">Alternar tema</span></button>
+
+</div>
+
+
+
+<script>
+
+  document.addEventListener('click', function(event) {
+
+    const img = event.target.closest('.thumb-img');
+
+    if (!img) {
+
+      const openImg = document.querySelector('.thumb-img.thumb-img--zoomed');
+
+      if (openImg) {
+
+        openImg.classList.remove('thumb-img--zoomed');
+
+      }
+
+      return;
+
+    }
+
+    event.preventDefault();
+
+    event.stopPropagation();
+
+    img.classList.toggle('thumb-img--zoomed');
+
+  });
+
+</script>
+
+
+
+<script>
+
+  (function() {
+
+    const slides = Array.from(document.querySelectorAll('.slide'));
+
+    if (!slides.length) return;
+
+    let current = 0;
+
+    document.body.classList.add('slide-mode');
+
+    slides[current].classList.add('active');
+
+
+
+    const prevBtn = document.querySelector('.nav-btn.prev');
+
+    const nextBtn = document.querySelector('.nav-btn.next');
+
+
+
+    function update() {
+
+      slides.forEach((slide, index) => {
+
+        slide.classList.toggle('active', index === current);
+
+      });
+
+    }
+
+
+
+    prevBtn && prevBtn.addEventListener('click', function() {
+
+      current = (current - 1 + slides.length) % slides.length;
+
+      update();
+
+    });
+
+    nextBtn && nextBtn.addEventListener('click', function() {
+
+      current = (current + 1) % slides.length;
+
+      update();
+
+    });
+
+
+
+    document.addEventListener('keydown', function(event) {
+
+      if (event.key === 'ArrowRight' || event.key === 'PageDown') {
+
+        current = (current + 1) % slides.length;
+
+        update();
+
+      }
+
+      if (event.key === 'ArrowLeft' || event.key === 'PageUp') {
+
+        current = (current - 1 + slides.length) % slides.length;
+
+        update();
+
+      }
+
+    });
+
+  })();
+
+</script>
+
+</body>
+
+</html>
+
+
+
